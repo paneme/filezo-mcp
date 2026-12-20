@@ -1,0 +1,41 @@
+{
+  "name": "filezo-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Remote MCP server that recommends browser-local Filezo file tools and workflows without receiving files.",
+  "homepage": "https://www.filezo.org/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/paneme/filezo-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/paneme/filezo-mcp/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "sync-catalog": "node scripts/sync-catalog.mjs",
+    "smoke:live": "node scripts/smoke-live.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.4.0",
+    "agents": "0.37.1",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261217.1",
+    "@modelcontextprotocol/client": "2.4.0",
+    "@types/node": "^26.6.12",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.176.0"
+  }
+}

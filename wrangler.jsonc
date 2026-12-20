@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "filezo-mcp",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-20",
+  "observability": {
+    "enabled": true
+  },
+  "routes": [
+    {
+      "pattern": "mcp.filezo.org",
+      "custom_domain": true
+    }
+  ]
+}

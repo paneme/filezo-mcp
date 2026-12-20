@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "org.filezo/filezo-mcp",
+  "title": "Filezo Local File Tools",
+  "description": "Guide-only MCP server that recommends Filezo browser-local file tools and workflows.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.filezo.org/",
+  "repository": {
+    "url": "https://github.com/paneme/filezo-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.filezo.org/mcp"
+    }
+  ]
+}

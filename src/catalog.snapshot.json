@@ -1,0 +1,1476 @@
+{
+  "schemaVersion": 1,
+  "site": {
+    "name": "Filezo",
+    "url": "https://www.filezo.org",
+    "description": "Free browser-based PDF, image and audio tools. Files are processed on your device and never uploaded.",
+    "privacyUrl": "https://www.filezo.org/privacy/",
+    "termsUrl": "https://www.filezo.org/terms/",
+    "supportEmail": "support@filezo.org",
+    "localOnly": true,
+    "mcpNote": "This MCP server only recommends Filezo tools and workflows and returns links. It never receives, stores, or processes file contents; files are handled locally in the browser at the linked page."
+  },
+  "categories": [
+    {
+      "id": "pdf",
+      "name": "PDF Tools",
+      "url": "https://www.filezo.org/pdf/",
+      "description": "Use free PDF tools to merge, split, compress, convert, extract images, and unlock files directly in your browser. No uploads, no sign-up, and no install."
+    },
+    {
+      "id": "image",
+      "name": "Image Tools",
+      "url": "https://www.filezo.org/image/",
+      "description": "Use free browser-based image tools for batch conversion, compression, corner rounding, dimension labels, and AI background removal with no uploads."
+    },
+    {
+      "id": "audio",
+      "name": "Audio Tools",
+      "url": "https://www.filezo.org/audio/",
+      "description": "Convert, compress, and extract audio from video in your browser. Supports MP3, WAV, OGG, FLAC, and M4A with batch processing. No uploads or sign-ups."
+    }
+  ],
+  "tools": [
+    {
+      "slug": "compress-pdf",
+      "name": "Compress PDF",
+      "category": "pdf",
+      "url": "https://www.filezo.org/compress-pdf/",
+      "description": "Reduce PDF size for email attachments and web uploads.",
+      "seoDescription": "Compress PDF files locally in your browser with Base, Standard, or HD modes. Batch process documents with selectable text, no upload, and no sign-up required.",
+      "primaryKeyword": "compress pdf",
+      "keywords": [],
+      "formats": [
+        "PDF"
+      ],
+      "group": "optimize",
+      "accepts": [
+        "pdf"
+      ],
+      "produces": [
+        "pdf"
+      ],
+      "related": [
+        {
+          "slug": "merge-pdf",
+          "name": "Merge PDF",
+          "url": "https://www.filezo.org/merge-pdf/"
+        },
+        {
+          "slug": "split-pdf",
+          "name": "Split PDF",
+          "url": "https://www.filezo.org/split-pdf/"
+        },
+        {
+          "slug": "unlock-pdf",
+          "name": "Unlock PDF",
+          "url": "https://www.filezo.org/unlock-pdf/"
+        },
+        {
+          "slug": "jpg-to-pdf",
+          "name": "Images to PDF",
+          "url": "https://www.filezo.org/jpg-to-pdf/"
+        }
+      ],
+      "next": [
+        {
+          "slug": "pdf-to-jpg",
+          "name": "PDF to Images",
+          "url": "https://www.filezo.org/pdf-to-jpg/",
+          "description": "One PNG per page"
+        },
+        {
+          "slug": "extract-images-from-pdf",
+          "name": "Extract Images from PDF",
+          "url": "https://www.filezo.org/extract-images-from-pdf/",
+          "description": "Save embedded images as separate files"
+        },
+        {
+          "slug": "merge-pdf",
+          "name": "Merge PDF",
+          "url": "https://www.filezo.org/merge-pdf/",
+          "description": "Join it with another PDF"
+        },
+        {
+          "slug": "split-pdf",
+          "name": "Split PDF",
+          "url": "https://www.filezo.org/split-pdf/",
+          "description": "Split into separate PDFs"
+        },
+        {
+          "slug": "unlock-pdf",
+          "name": "Unlock PDF",
+          "url": "https://www.filezo.org/unlock-pdf/",
+          "description": "Remove the open password"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Are my PDF files uploaded when I compress them?",
+          "a": "No. Compression runs locally in your browser, with no upload and no account required."
+        },
+        {
+          "q": "Will compression reduce quality or make text unselectable?",
+          "a": "Higher compression can lower image detail depending on the Base, Standard, or HD preset, but text stays selectable and searchable."
+        },
+        {
+          "q": "Can I compress a PDF to an exact size like 1 MB, 2 MB, or 5 MB?",
+          "a": "Not by target size. Pick Base, Standard, or HD and check the output size shown after compression before downloading."
+        },
+        {
+          "q": "Does it work on scanned, encrypted, or several PDFs?",
+          "a": "You can batch-compress PDFs; text-based files shrink more than scans, and encrypted or damaged PDFs cannot be processed."
+        },
+        {
+          "q": "Can I compress a PDF on a Mac or Windows without uploading it?",
+          "a": "Yes. It runs in your browser on Mac, Windows, Linux, and mobile, so files are compressed on your device and never uploaded."
+        }
+      ],
+      "published": "2026-12-02",
+      "updated": "2026-12-18"
+    },
+    {
+      "slug": "merge-pdf",
+      "name": "Merge PDF",
+      "category": "pdf",
+      "url": "https://www.filezo.org/merge-pdf/",
+      "description": "Combine multiple PDFs into one file in the order you choose.",
+      "seoDescription": "Merge PDF files in your browser with no upload or sign-up. Select multiple documents, set your order, and download a clean file with no watermark added.",
+      "primaryKeyword": "merge pdf",
+      "keywords": [],
+      "formats": [
+        "PDF"
+      ],
+      "group": "organize",
+      "accepts": [
+        "pdf"
+      ],
+      "produces": [
+        "pdf"
+      ],
+      "related": [
+        {
+          "slug": "compress-pdf",
+          "name": "Compress PDF",
+          "url": "https://www.filezo.org/compress-pdf/"
+        },
+        {
+          "slug": "split-pdf",
+          "name": "Split PDF",
+          "url": "https://www.filezo.org/split-pdf/"
+        },
+        {
+          "slug": "unlock-pdf",
+          "name": "Unlock PDF",
+          "url": "https://www.filezo.org/unlock-pdf/"
+        },
+        {
+          "slug": "jpg-to-pdf",
+          "name": "Images to PDF",
+          "url": "https://www.filezo.org/jpg-to-pdf/"
+        }
+      ],
+      "next": [
+        {
+          "slug": "pdf-to-jpg",
+          "name": "PDF to Images",
+          "url": "https://www.filezo.org/pdf-to-jpg/",
+          "description": "One PNG per page"
+        },
+        {
+          "slug": "extract-images-from-pdf",
+          "name": "Extract Images from PDF",
+          "url": "https://www.filezo.org/extract-images-from-pdf/",
+          "description": "Save embedded images as separate files"
+        },
+        {
+          "slug": "split-pdf",
+          "name": "Split PDF",
+          "url": "https://www.filezo.org/split-pdf/",
+          "description": "Split into separate PDFs"
+        },
+        {
+          "slug": "compress-pdf",
+          "name": "Compress PDF",
+          "url": "https://www.filezo.org/compress-pdf/",
+          "description": "Reduce the PDF file size further"
+        },
+        {
+          "slug": "unlock-pdf",
+          "name": "Unlock PDF",
+          "url": "https://www.filezo.org/unlock-pdf/",
+          "description": "Remove the open password"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Are my PDF files uploaded when I merge them?",
+          "a": "No. Files are merged locally in your browser without uploading anything or creating an account."
+        },
+        {
+          "q": "Does merging add a watermark or cost anything?",
+          "a": "No. Merging is free and adds no watermark to the downloaded file."
+        },
+        {
+          "q": "Can I change the order of files or pages?",
+          "a": "You can reorder files before merging with Move up and Move down; reordering pages inside a PDF is not supported."
+        },
+        {
+          "q": "Why did a PDF fail or run slowly?",
+          "a": "Encrypted or corrupted PDFs cannot be processed. Large files depend on browser memory and may be slower on mobile."
+        },
+        {
+          "q": "Can I combine PDF files into one without Adobe or an account?",
+          "a": "Yes. Merging runs in your browser with no Adobe software, no account, and no upload; on iPhone or Android, open the page in a mobile browser and select your PDFs."
+        }
+      ],
+      "published": "2026-12-02",
+      "updated": "2026-12-18"
+    },
+    {
+      "slug": "pdf-to-jpg",
+      "name": "PDF to Images",
+      "category": "pdf",
+      "url": "https://www.filezo.org/pdf-to-jpg/",
+      "description": "Export every PDF page as a PNG, JPG, or WebP image.",
+      "seoDescription": "Convert PDF to JPG or PNG pages locally without uploading files. Pick your output format and download single images or a ZIP archive directly.",
+      "primaryKeyword": "pdf to jpg",
+      "keywords": [],
+      "formats": [
+        "PDF",
+        "PNG",
+        "JPG",
+        "WebP"
+      ],
+      "group": "convert",
+      "accepts": [
+        "pdf"
+      ],
+      "produces": [
+        "image"
+      ],
+      "related": [
+        {
+          "slug": "extract-images-from-pdf",
+          "name": "Extract Images from PDF",
+          "url": "https://www.filezo.org/extract-images-from-pdf/"
+        },
+        {
+          "slug": "image-converter",
+          "name": "Image Converter",
+          "url": "https://www.filezo.org/image-converter/"
+        },
+        {
+          "slug": "round-image-corners",
+          "name": "Round Image Corners",
+          "url": "https://www.filezo.org/round-image-corners/"
+        },
+        {
+          "slug": "compress-image",
+          "name": "Compress Image",
+          "url": "https://www.filezo.org/compress-image/"
+        }
+      ],
+      "next": [
+        {
+          "slug": "compress-image",
+          "name": "Compress Image",
+          "url": "https://www.filezo.org/compress-image/",
+          "description": "Reduce the image file size"
+        },
+        {
+          "slug": "image-converter",
+          "name": "Image Converter",
+          "url": "https://www.filezo.org/image-converter/",
+          "description": "Convert between image formats"
+        },
+        {
+          "slug": "round-image-corners",
+          "name": "Round Image Corners",
+          "url": "https://www.filezo.org/round-image-corners/",
+          "description": "Round the image corners"
+        },
+        {
+          "slug": "jpg-to-pdf",
+          "name": "Images to PDF",
+          "url": "https://www.filezo.org/jpg-to-pdf/",
+          "description": "Combine images into one PDF"
+        },
+        {
+          "slug": "background-remover",
+          "name": "Background Remover",
+          "url": "https://www.filezo.org/background-remover/",
+          "description": "Remove the image background"
+        },
+        {
+          "slug": "image-dimension-tool",
+          "name": "Image Dimension Tool",
+          "url": "https://www.filezo.org/image-dimension-tool/",
+          "description": "Add dimension labels to the image"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Are my PDF files uploaded when I convert them?",
+          "a": "No. Conversion runs locally in your browser with no upload or registration, though large PDFs depend on available memory."
+        },
+        {
+          "q": "Can I change the output resolution or DPI?",
+          "a": "No. Pages render at a fixed 3x scale (about 216 DPI), with no custom DPI setting and no text layer or OCR."
+        },
+        {
+          "q": "Can I convert only some pages or several PDFs at once?",
+          "a": "No. Each run handles one PDF and converts every page; split the PDF first if you need a page range."
+        },
+        {
+          "q": "Which formats can I download?",
+          "a": "Choose PNG, JPG, or WebP, then save pages individually or as a ZIP archive. Encrypted or damaged PDFs cannot be processed."
+        },
+        {
+          "q": "Is this PDF to JPG converter free with no sign-up?",
+          "a": "Yes. It is free, requires no account or sign-up, and runs in your browser without uploading the PDF."
+        }
+      ],
+      "published": "2026-12-02",
+      "updated": "2026-12-18"
+    },
+    {
+      "slug": "jpg-to-pdf",
+      "name": "Images to PDF",
+      "category": "pdf",
+      "url": "https://www.filezo.org/jpg-to-pdf/",
+      "description": "Combine multiple JPG or PNG images into a single PDF.",
+      "seoDescription": "Convert JPG to PDF or combine PNG images into one file locally in your browser with no upload, custom page sizes, and easy reordering before download.",
+      "primaryKeyword": "jpg to pdf",
+      "keywords": [],
+      "formats": [
+        "JPG",
+        "PNG",
+        "PDF"
+      ],
+      "group": "convert",
+      "accepts": [
+        "image"
+      ],
+      "produces": [
+        "pdf"
+      ],
+      "related": [
+        {
+          "slug": "compress-pdf",
+          "name": "Compress PDF",
+          "url": "https://www.filezo.org/compress-pdf/"
+        },
+        {
+          "slug": "merge-pdf",
+          "name": "Merge PDF",
+          "url": "https://www.filezo.org/merge-pdf/"
+        },
+        {
+          "slug": "split-pdf",
+          "name": "Split PDF",
+          "url": "https://www.filezo.org/split-pdf/"
+        },
+        {
+          "slug": "unlock-pdf",
+          "name": "Unlock PDF",
+          "url": "https://www.filezo.org/unlock-pdf/"
+        }
+      ],
+      "next": [
+        {
+          "slug": "pdf-to-jpg",
+          "name": "PDF to Images",
+          "url": "https://www.filezo.org/pdf-to-jpg/",
+          "description": "One PNG per page"
+        },
+        {
+          "slug": "extract-images-from-pdf",
+          "name": "Extract Images from PDF",
+          "url": "https://www.filezo.org/extract-images-from-pdf/",
+          "description": "Save embedded images as separate files"
+        },
+        {
+          "slug": "merge-pdf",
+          "name": "Merge PDF",
+          "url": "https://www.filezo.org/merge-pdf/",
+          "description": "Join it with another PDF"
+        },
+        {
+          "slug": "split-pdf",
+          "name": "Split PDF",
+          "url": "https://www.filezo.org/split-pdf/",
+          "description": "Split into separate PDFs"
+        },
+        {
+          "slug": "compress-pdf",
+          "name": "Compress PDF",
+          "url": "https://www.filezo.org/compress-pdf/",
+          "description": "Reduce the PDF file size further"
+        },
+        {
+          "slug": "unlock-pdf",
+          "name": "Unlock PDF",
+          "url": "https://www.filezo.org/unlock-pdf/",
+          "description": "Remove the open password"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Are my images uploaded when I convert them to PDF?",
+          "a": "No. Conversion runs locally in your browser, and no account is required; large batches depend on available memory."
+        },
+        {
+          "q": "Which image formats can I combine, and is HEIC supported?",
+          "a": "You can combine JPG, PNG, WebP, GIF, and BMP files, one image per page. HEIC is not supported, so convert it first."
+        },
+        {
+          "q": "Can I reorder images and choose a page size?",
+          "a": "Yes. Reorder images before creating the PDF and choose A4, Letter, or Fit to image for the pages."
+        },
+        {
+          "q": "Does the PDF include OCR text, a password, or a watermark?",
+          "a": "No. Text inside photos stays non-selectable, and the tool adds no password protection or watermark."
+        },
+        {
+          "q": "Is JPG to PDF free with no sign-up, and does it work on iPhone?",
+          "a": "Yes. It is free, requires no account or sign-up, and runs in desktop and mobile browsers, including on iPhone."
+        }
+      ],
+      "published": "2026-12-02",
+      "updated": "2026-12-18"
+    },
+    {
+      "slug": "split-pdf",
+      "name": "Split PDF",
+      "category": "pdf",
+      "url": "https://www.filezo.org/split-pdf/",
+      "description": "Split a PDF by page range or fixed page count.",
+      "seoDescription": "Split PDF files into single pages or custom ranges in your browser. A free pdf splitter with local processing, no uploads, and no sign-up required.",
+      "primaryKeyword": "split pdf",
+      "keywords": [],
+      "formats": [
+        "PDF"
+      ],
+      "group": "organize",
+      "accepts": [
+        "pdf"
+      ],
+      "produces": [
+        "pdf"
+      ],
+      "related": [
+        {
+          "slug": "compress-pdf",
+          "name": "Compress PDF",
+          "url": "https://www.filezo.org/compress-pdf/"
+        },
+        {
+          "slug": "merge-pdf",
+          "name": "Merge PDF",
+          "url": "https://www.filezo.org/merge-pdf/"
+        },
+        {
+          "slug": "unlock-pdf",
+          "name": "Unlock PDF",
+          "url": "https://www.filezo.org/unlock-pdf/"
+        },
+        {
+          "slug": "jpg-to-pdf",
+          "name": "Images to PDF",
+          "url": "https://www.filezo.org/jpg-to-pdf/"
+        }
+      ],
+      "next": [
+        {
+          "slug": "pdf-to-jpg",
+          "name": "PDF to Images",
+          "url": "https://www.filezo.org/pdf-to-jpg/",
+          "description": "One PNG per page"
+        },
+        {
+          "slug": "extract-images-from-pdf",
+          "name": "Extract Images from PDF",
+          "url": "https://www.filezo.org/extract-images-from-pdf/",
+          "description": "Save embedded images as separate files"
+        },
+        {
+          "slug": "merge-pdf",
+          "name": "Merge PDF",
+          "url": "https://www.filezo.org/merge-pdf/",
+          "description": "Join it with another PDF"
+        },
+        {
+          "slug": "compress-pdf",
+          "name": "Compress PDF",
+          "url": "https://www.filezo.org/compress-pdf/",
+          "description": "Reduce the PDF file size further"
+        },
+        {
+          "slug": "unlock-pdf",
+          "name": "Unlock PDF",
+          "url": "https://www.filezo.org/unlock-pdf/",
+          "description": "Remove the open password"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Are my PDF files uploaded when I split them?",
+          "a": "No. Splitting runs locally in your browser, free and without an account."
+        },
+        {
+          "q": "What split options does it offer?",
+          "a": "Split into one PDF per page, or extract a continuous page range from first to last. Download files individually or as one ZIP."
+        },
+        {
+          "q": "Can it unlock, repair, or combine PDFs?",
+          "a": "No. Encrypted or damaged PDFs cannot be processed, and merging, reordering, and encrypting are not supported."
+        },
+        {
+          "q": "Is there a page or file size limit?",
+          "a": "There is no fixed limit, but very large or long PDFs may run slowly or fail depending on browser memory and processing time."
+        },
+        {
+          "q": "How do I split a PDF in half or split it on my phone?",
+          "a": "For half, extract a continuous range from the first page to the middle page, then repeat for the rest. For individual pages, choose one file per page; both work in mobile browsers on a phone."
+        }
+      ],
+      "published": "2026-12-17",
+      "updated": "2026-12-19"
+    },
+    {
+      "slug": "extract-images-from-pdf",
+      "name": "Extract Images from PDF",
+      "category": "pdf",
+      "url": "https://www.filezo.org/extract-images-from-pdf/",
+      "description": "Pull embedded images out of a PDF in common formats.",
+      "seoDescription": "Extract images from PDF files in your browser with no upload. Pull each embedded image, save common image files locally, and keep your documents private.",
+      "primaryKeyword": "extract images from pdf",
+      "keywords": [],
+      "formats": [
+        "PDF",
+        "JPG",
+        "PNG"
+      ],
+      "group": "convert",
+      "accepts": [
+        "pdf"
+      ],
+      "produces": [
+        "image"
+      ],
+      "related": [
+        {
+          "slug": "pdf-to-jpg",
+          "name": "PDF to Images",
+          "url": "https://www.filezo.org/pdf-to-jpg/"
+        },
+        {
+          "slug": "round-image-corners",
+          "name": "Round Image Corners",
+          "url": "https://www.filezo.org/round-image-corners/"
+        },
+        {
+          "slug": "compress-image",
+          "name": "Compress Image",
+          "url": "https://www.filezo.org/compress-image/"
+        },
+        {
+          "slug": "background-remover",
+          "name": "Background Remover",
+          "url": "https://www.filezo.org/background-remover/"
+        }
+      ],
+      "next": [
+        {
+          "slug": "compress-image",
+          "name": "Compress Image",
+          "url": "https://www.filezo.org/compress-image/",
+          "description": "Reduce the image file size"
+        },
+        {
+          "slug": "image-converter",
+          "name": "Image Converter",
+          "url": "https://www.filezo.org/image-converter/",
+          "description": "Convert between image formats"
+        },
+        {
+          "slug": "round-image-corners",
+          "name": "Round Image Corners",
+          "url": "https://www.filezo.org/round-image-corners/",
+          "description": "Round the image corners"
+        },
+        {
+          "slug": "jpg-to-pdf",
+          "name": "Images to PDF",
+          "url": "https://www.filezo.org/jpg-to-pdf/",
+          "description": "Combine images into one PDF"
+        },
+        {
+          "slug": "background-remover",
+          "name": "Background Remover",
+          "url": "https://www.filezo.org/background-remover/",
+          "description": "Remove the image background"
+        },
+        {
+          "slug": "image-dimension-tool",
+          "name": "Image Dimension Tool",
+          "url": "https://www.filezo.org/image-dimension-tool/",
+          "description": "Add dimension labels to the image"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Are my PDF files uploaded when I extract images?",
+          "a": "No. Each PDF is processed locally in your browser on Mac, Windows, or mobile for free, with no upload and no sign-up."
+        },
+        {
+          "q": "Does this convert whole pages to images or only embedded pictures?",
+          "a": "It only extracts embedded raster images and photos as PNG files; transparent areas stay transparent in the exported PNG. Rendering whole pages is what PDF to Images does."
+        },
+        {
+          "q": "Why did a PDF return no extracted images?",
+          "a": "PDFs containing only text or vector graphics may have no embedded bitmap images. The tool does not use OCR."
+        },
+        {
+          "q": "How do I save the images, and are there limits?",
+          "a": "Download PNGs individually or as a ZIP archive. It handles one PDF at a time; encrypted or damaged files cannot be processed."
+        },
+        {
+          "q": "Do extracted images keep transparency and original dimensions?",
+          "a": "Yes. Extracted images keep their original pixel dimensions, and transparent areas stay transparent in the exported PNG. The tool does not crop, resize, or add a background."
+        }
+      ],
+      "published": "2026-12-17",
+      "updated": "2026-12-18"
+    },
+    {
+      "slug": "unlock-pdf",
+      "name": "Unlock PDF",
+      "category": "pdf",
+      "url": "https://www.filezo.org/unlock-pdf/",
+      "description": "Remove restrictions from a PDF when you know the password.",
+      "seoDescription": "Remove PDF permission limits or unlock a PDF with a known password locally in your browser. Free, no upload, no account; does not crack forgotten passwords.",
+      "primaryKeyword": "unlock pdf",
+      "keywords": [],
+      "formats": [
+        "PDF"
+      ],
+      "group": "security",
+      "accepts": [
+        "pdf"
+      ],
+      "produces": [
+        "pdf"
+      ],
+      "related": [
+        {
+          "slug": "compress-pdf",
+          "name": "Compress PDF",
+          "url": "https://www.filezo.org/compress-pdf/"
+        },
+        {
+          "slug": "merge-pdf",
+          "name": "Merge PDF",
+          "url": "https://www.filezo.org/merge-pdf/"
+        },
+        {
+          "slug": "split-pdf",
+          "name": "Split PDF",
+          "url": "https://www.filezo.org/split-pdf/"
+        },
+        {
+          "slug": "jpg-to-pdf",
+          "name": "Images to PDF",
+          "url": "https://www.filezo.org/jpg-to-pdf/"
+        }
+      ],
+      "next": [
+        {
+          "slug": "pdf-to-jpg",
+          "name": "PDF to Images",
+          "url": "https://www.filezo.org/pdf-to-jpg/",
+          "description": "One PNG per page"
+        },
+        {
+          "slug": "extract-images-from-pdf",
+          "name": "Extract Images from PDF",
+          "url": "https://www.filezo.org/extract-images-from-pdf/",
+          "description": "Save embedded images as separate files"
+        },
+        {
+          "slug": "merge-pdf",
+          "name": "Merge PDF",
+          "url": "https://www.filezo.org/merge-pdf/",
+          "description": "Join it with another PDF"
+        },
+        {
+          "slug": "split-pdf",
+          "name": "Split PDF",
+          "url": "https://www.filezo.org/split-pdf/",
+          "description": "Split into separate PDFs"
+        },
+        {
+          "slug": "compress-pdf",
+          "name": "Compress PDF",
+          "url": "https://www.filezo.org/compress-pdf/",
+          "description": "Reduce the PDF file size further"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can I unlock a PDF if I forgot the password?",
+          "a": "No. Open-password files require the correct password; the tool never guesses, brute-forces, or bypasses encryption."
+        },
+        {
+          "q": "Are my PDF files or passwords uploaded to a server?",
+          "a": "No. Files stay in your browser, and passwords are used only in current-page memory without being stored."
+        },
+        {
+          "q": "What happens to a PDF that only has printing or copying limits?",
+          "a": "Owner-password restrictions are removed automatically, preserving page count, text, images, and page dimensions in unlocked.pdf."
+        },
+        {
+          "q": "What if the PDF is not encrypted or uses an unsupported cipher?",
+          "a": "Unencrypted PDFs show a notice that unlocking is unnecessary; damaged files or unsupported encryption are rejected."
+        },
+        {
+          "q": "Does Unlock PDF work on iPhone or Android?",
+          "a": "Yes, in mobile browsers, though large PDFs process more slowly than on desktop."
+        }
+      ],
+      "published": "2026-12-18",
+      "updated": "2026-12-18"
+    },
+    {
+      "slug": "image-dimension-tool",
+      "name": "Image Dimension Tool",
+      "category": "image",
+      "url": "https://www.filezo.org/image-dimension-tool/",
+      "description": "Add rulers and dimension labels to any image to mark lengths, widths, and notes.",
+      "seoDescription": "Add dimensions to photo online: draw manual dimension lines and labels, type the size in cm or inches with automatic unit conversion, export PNG. No upload.",
+      "primaryKeyword": "add dimensions to photo",
+      "keywords": [],
+      "formats": [
+        "JPG",
+        "PNG"
+      ],
+      "group": "edit",
+      "accepts": [
+        "image"
+      ],
+      "produces": [
+        "image"
+      ],
+      "related": [
+        {
+          "slug": "image-converter",
+          "name": "Image Converter",
+          "url": "https://www.filezo.org/image-converter/"
+        },
+        {
+          "slug": "round-image-corners",
+          "name": "Round Image Corners",
+          "url": "https://www.filezo.org/round-image-corners/"
+        },
+        {
+          "slug": "compress-image",
+          "name": "Compress Image",
+          "url": "https://www.filezo.org/compress-image/"
+        },
+        {
+          "slug": "background-remover",
+          "name": "Background Remover",
+          "url": "https://www.filezo.org/background-remover/"
+        }
+      ],
+      "next": [
+        {
+          "slug": "compress-image",
+          "name": "Compress Image",
+          "url": "https://www.filezo.org/compress-image/",
+          "description": "Reduce the image file size"
+        },
+        {
+          "slug": "image-converter",
+          "name": "Image Converter",
+          "url": "https://www.filezo.org/image-converter/",
+          "description": "Convert between image formats"
+        },
+        {
+          "slug": "round-image-corners",
+          "name": "Round Image Corners",
+          "url": "https://www.filezo.org/round-image-corners/",
+          "description": "Round the image corners"
+        },
+        {
+          "slug": "jpg-to-pdf",
+          "name": "Images to PDF",
+          "url": "https://www.filezo.org/jpg-to-pdf/",
+          "description": "Combine images into one PDF"
+        },
+        {
+          "slug": "background-remover",
+          "name": "Background Remover",
+          "url": "https://www.filezo.org/background-remover/",
+          "description": "Remove the image background"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does this tool measure objects automatically?",
+          "a": "No. It is a manual labeling tool for adding dimensions to a photo or image: drag dimension lines onto the picture and type the values and units you measured. It does not guess real-world sizes from pixels."
+        },
+        {
+          "q": "Are my photos uploaded to a server?",
+          "a": "No. Editing and PNG export run entirely in your browser, with no upload and no account required."
+        },
+        {
+          "q": "Which image formats can I use, and can I paste screenshots?",
+          "a": "Open JPG, PNG, WebP, or HEIC images one at a time on desktop or in mobile browsers such as Safari on iPhone, or paste a screenshot from your clipboard with Ctrl+V."
+        },
+        {
+          "q": "Will it resize or crop my image?",
+          "a": "No. It only draws measurement lines and labels on top and exports a PNG at the original pixel dimensions."
+        },
+        {
+          "q": "Can I add more than one measurement or show two units?",
+          "a": "Yes. Add more than one dimension line to the same photo, and turn on a second unit to show both values together—for example, 60 cm and 23.62 in. The second value converts automatically while you edit unless you type your own. Adjust line style, width, endpoints, color, text size, and label position; batch editing is not supported."
+        }
+      ],
+      "published": "2026-12-06",
+      "updated": "2026-12-18"
+    },
+    {
+      "slug": "image-converter",
+      "name": "Image Converter",
+      "category": "image",
+      "url": "https://www.filezo.org/image-converter/",
+      "description": "Convert between JPG, PNG, WebP, HEIC, and more, with transparency support.",
+      "seoDescription": "Use this free image converter and image format converter to process JPG, PNG, WebP, HEIC, GIF, and BMP files locally in your browser with no uploads.",
+      "primaryKeyword": "image converter",
+      "keywords": [],
+      "formats": [
+        "JPG",
+        "PNG",
+        "WebP",
+        "HEIC"
+      ],
+      "group": "convert",
+      "accepts": [
+        "image"
+      ],
+      "produces": [
+        "image"
+      ],
+      "related": [
+        {
+          "slug": "pdf-to-jpg",
+          "name": "PDF to Images",
+          "url": "https://www.filezo.org/pdf-to-jpg/"
+        },
+        {
+          "slug": "image-dimension-tool",
+          "name": "Image Dimension Tool",
+          "url": "https://www.filezo.org/image-dimension-tool/"
+        },
+        {
+          "slug": "compress-image",
+          "name": "Compress Image",
+          "url": "https://www.filezo.org/compress-image/"
+        },
+        {
+          "slug": "background-remover",
+          "name": "Background Remover",
+          "url": "https://www.filezo.org/background-remover/"
+        }
+      ],
+      "next": [
+        {
+          "slug": "compress-image",
+          "name": "Compress Image",
+          "url": "https://www.filezo.org/compress-image/",
+          "description": "Reduce the image file size"
+        },
+        {
+          "slug": "round-image-corners",
+          "name": "Round Image Corners",
+          "url": "https://www.filezo.org/round-image-corners/",
+          "description": "Round the image corners"
+        },
+        {
+          "slug": "jpg-to-pdf",
+          "name": "Images to PDF",
+          "url": "https://www.filezo.org/jpg-to-pdf/",
+          "description": "Combine images into one PDF"
+        },
+        {
+          "slug": "background-remover",
+          "name": "Background Remover",
+          "url": "https://www.filezo.org/background-remover/",
+          "description": "Remove the image background"
+        },
+        {
+          "slug": "image-dimension-tool",
+          "name": "Image Dimension Tool",
+          "url": "https://www.filezo.org/image-dimension-tool/",
+          "description": "Add dimension labels to the image"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Are my images uploaded when I convert them?",
+          "a": "No. All conversions run locally in your browser with no uploads, accounts, or fees."
+        },
+        {
+          "q": "How do I convert HEIC or WebP to JPG?",
+          "a": "Select the files, choose JPG as the output format, and adjust quality if needed. You can pick a fill color for transparent areas."
+        },
+        {
+          "q": "Will transparency be preserved?",
+          "a": "Yes for PNG and WebP exports. JPG has no transparency, so transparent areas are filled with your chosen background color."
+        },
+        {
+          "q": "Can I crop, retouch, or upscale images, or convert PDF/SVG/TIFF?",
+          "a": "No. It only converts JPG, PNG, WebP, GIF, BMP, and HEIC inputs to JPG, PNG, or WebP; cropping, retouching, upscaling, and PDF/SVG/TIFF input are not supported."
+        },
+        {
+          "q": "Can I batch convert images to JPG or PNG on Windows or Mac?",
+          "a": "Yes. Select multiple files, choose JPG, PNG, or WebP as the output format, and convert them in one batch; everything runs locally in your browser on Windows, Mac, and mobile."
+        }
+      ],
+      "published": "2026-12-02",
+      "updated": "2026-12-19"
+    },
+    {
+      "slug": "round-image-corners",
+      "name": "Round Image Corners",
+      "category": "image",
+      "url": "https://www.filezo.org/round-image-corners/",
+      "description": "Round the four corners with a pixel radius and export transparent PNG in batch.",
+      "seoDescription": "Use this round corners image tool to round image corners in batches with exact pixel radii. Export transparent PNGs locally in your browser with no sign-up.",
+      "primaryKeyword": "round image corners",
+      "keywords": [
+        "圆角",
+        "图片圆角",
+        "圆角图片",
+        "切圆角",
+        "倒角",
+        "圆角头像",
+        "rounded corners",
+        "round corners"
+      ],
+      "formats": [
+        "JPG",
+        "PNG",
+        "WebP"
+      ],
+      "group": "edit",
+      "accepts": [
+        "image"
+      ],
+      "produces": [
+        "image"
+      ],
+      "related": [
+        {
+          "slug": "pdf-to-jpg",
+          "name": "PDF to Images",
+          "url": "https://www.filezo.org/pdf-to-jpg/"
+        },
+        {
+          "slug": "extract-images-from-pdf",
+          "name": "Extract Images from PDF",
+          "url": "https://www.filezo.org/extract-images-from-pdf/"
+        },
+        {
+          "slug": "image-dimension-tool",
+          "name": "Image Dimension Tool",
+          "url": "https://www.filezo.org/image-dimension-tool/"
+        },
+        {
+          "slug": "background-remover",
+          "name": "Background Remover",
+          "url": "https://www.filezo.org/background-remover/"
+        }
+      ],
+      "next": [
+        {
+          "slug": "compress-image",
+          "name": "Compress Image",
+          "url": "https://www.filezo.org/compress-image/",
+          "description": "Reduce the image file size"
+        },
+        {
+          "slug": "image-converter",
+          "name": "Image Converter",
+          "url": "https://www.filezo.org/image-converter/",
+          "description": "Convert between image formats"
+        },
+        {
+          "slug": "jpg-to-pdf",
+          "name": "Images to PDF",
+          "url": "https://www.filezo.org/jpg-to-pdf/",
+          "description": "Combine images into one PDF"
+        },
+        {
+          "slug": "background-remover",
+          "name": "Background Remover",
+          "url": "https://www.filezo.org/background-remover/",
+          "description": "Remove the image background"
+        },
+        {
+          "slug": "image-dimension-tool",
+          "name": "Image Dimension Tool",
+          "url": "https://www.filezo.org/image-dimension-tool/",
+          "description": "Add dimension labels to the image"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Are my images uploaded to a server?",
+          "a": "No. Corner rounding runs locally in your browser with no uploads, account, or sign-up required."
+        },
+        {
+          "q": "Which formats can I import, and what do I get back?",
+          "a": "Batch-process JPG, PNG, and WebP images; results export as PNG files with transparent corners."
+        },
+        {
+          "q": "Does rounding corners crop or resize my image?",
+          "a": "No. It preserves the original dimensions and pixels, applying one uniform radius in pixels with presets, custom px, or Max."
+        },
+        {
+          "q": "Can I round just one corner, or use HEIC or GIF?",
+          "a": "No. All four corners are rounded equally, and HEIC or GIF inputs are not supported."
+        },
+        {
+          "q": "Is this round image corners tool free, and does it add a watermark?",
+          "a": "Yes. It is free, adds no watermark, and runs in your browser with no sign-up or upload."
+        }
+      ],
+      "published": "2026-12-06",
+      "updated": "2026-12-18"
+    },
+    {
+      "slug": "compress-image",
+      "name": "Compress Image",
+      "category": "image",
+      "url": "https://www.filezo.org/compress-image/",
+      "description": "Reduce JPG, PNG, and WebP file size while keeping the image usable.",
+      "seoDescription": "Compress JPG, PNG, and WebP images locally with no upload. Batch compress images online while keeping original dimensions and format. Start compressing free.",
+      "primaryKeyword": "compress image",
+      "keywords": [],
+      "formats": [
+        "JPG",
+        "PNG",
+        "WebP"
+      ],
+      "group": "optimize",
+      "accepts": [
+        "image"
+      ],
+      "produces": [
+        "image"
+      ],
+      "related": [
+        {
+          "slug": "pdf-to-jpg",
+          "name": "PDF to Images",
+          "url": "https://www.filezo.org/pdf-to-jpg/"
+        },
+        {
+          "slug": "extract-images-from-pdf",
+          "name": "Extract Images from PDF",
+          "url": "https://www.filezo.org/extract-images-from-pdf/"
+        },
+        {
+          "slug": "image-dimension-tool",
+          "name": "Image Dimension Tool",
+          "url": "https://www.filezo.org/image-dimension-tool/"
+        },
+        {
+          "slug": "image-converter",
+          "name": "Image Converter",
+          "url": "https://www.filezo.org/image-converter/"
+        }
+      ],
+      "next": [
+        {
+          "slug": "image-converter",
+          "name": "Image Converter",
+          "url": "https://www.filezo.org/image-converter/",
+          "description": "Convert between image formats"
+        },
+        {
+          "slug": "round-image-corners",
+          "name": "Round Image Corners",
+          "url": "https://www.filezo.org/round-image-corners/",
+          "description": "Round the image corners"
+        },
+        {
+          "slug": "jpg-to-pdf",
+          "name": "Images to PDF",
+          "url": "https://www.filezo.org/jpg-to-pdf/",
+          "description": "Combine images into one PDF"
+        },
+        {
+          "slug": "background-remover",
+          "name": "Background Remover",
+          "url": "https://www.filezo.org/background-remover/",
+          "description": "Remove the image background"
+        },
+        {
+          "slug": "image-dimension-tool",
+          "name": "Image Dimension Tool",
+          "url": "https://www.filezo.org/image-dimension-tool/",
+          "description": "Add dimension labels to the image"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Are my images uploaded when I compress them?",
+          "a": "No. Compression runs locally in your browser with no uploads, account, or cost."
+        },
+        {
+          "q": "Can I compress an image to 500 KB or 1 MB, or set the quality?",
+          "a": "No. Compression is automatic to balance quality and file size; there is no manual quality slider or target file size option, and already-compressed images may not get smaller."
+        },
+        {
+          "q": "Which formats are supported, and do dimensions change?",
+          "a": "You can batch-compress JPG, PNG, and WebP images. Original dimensions and formats are preserved; the tool does not convert formats or crop. PNG images are re-encoded with a 256-color palette, so their savings can be smaller than JPG."
+        },
+        {
+          "q": "Will every image get smaller without losing quality, and can I preview first?",
+          "a": "Not every file is guaranteed to shrink, and re-encoding can reduce detail slightly. Click any result thumbnail to preview the compressed image before downloading."
+        },
+        {
+          "q": "Is there a limit on image size or batch count?",
+          "a": "There is no fixed count limit, though very large images or large batches depend on your browser's available memory."
+        }
+      ],
+      "published": "2026-12-17",
+      "updated": "2026-12-18"
+    },
+    {
+      "slug": "background-remover",
+      "name": "Background Remover",
+      "category": "image",
+      "url": "https://www.filezo.org/background-remover/",
+      "description": "Remove the background from photos online and export transparent PNG, mask, or solid-background images in batch.",
+      "seoDescription": "Use this background remover to remove background from JPG, PNG, WebP, and HEIC photos locally in your browser with no uploads, plus export PNG, WebP, or masks.",
+      "primaryKeyword": "background remover",
+      "keywords": [
+        "抠图",
+        "在线抠图",
+        "图片去背景",
+        "去背景",
+        "透明背景",
+        "移除背景",
+        "remove background",
+        "transparent background",
+        "cutout",
+        "png"
+      ],
+      "formats": [
+        "JPG",
+        "PNG",
+        "WebP",
+        "HEIC"
+      ],
+      "group": "optimize",
+      "accepts": [
+        "image"
+      ],
+      "produces": [
+        "image"
+      ],
+      "related": [
+        {
+          "slug": "extract-images-from-pdf",
+          "name": "Extract Images from PDF",
+          "url": "https://www.filezo.org/extract-images-from-pdf/"
+        },
+        {
+          "slug": "image-converter",
+          "name": "Image Converter",
+          "url": "https://www.filezo.org/image-converter/"
+        },
+        {
+          "slug": "round-image-corners",
+          "name": "Round Image Corners",
+          "url": "https://www.filezo.org/round-image-corners/"
+        },
+        {
+          "slug": "image-dimension-tool",
+          "name": "Image Dimension Tool",
+          "url": "https://www.filezo.org/image-dimension-tool/"
+        }
+      ],
+      "next": [
+        {
+          "slug": "compress-image",
+          "name": "Compress Image",
+          "url": "https://www.filezo.org/compress-image/",
+          "description": "Reduce the image file size"
+        },
+        {
+          "slug": "image-converter",
+          "name": "Image Converter",
+          "url": "https://www.filezo.org/image-converter/",
+          "description": "Convert between image formats"
+        },
+        {
+          "slug": "round-image-corners",
+          "name": "Round Image Corners",
+          "url": "https://www.filezo.org/round-image-corners/",
+          "description": "Round the image corners"
+        },
+        {
+          "slug": "jpg-to-pdf",
+          "name": "Images to PDF",
+          "url": "https://www.filezo.org/jpg-to-pdf/",
+          "description": "Combine images into one PDF"
+        },
+        {
+          "slug": "image-dimension-tool",
+          "name": "Image Dimension Tool",
+          "url": "https://www.filezo.org/image-dimension-tool/",
+          "description": "Add dimension labels to the image"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Are my photos uploaded when I remove the background?",
+          "a": "No. The local AI model runs in your browser, so photos are never uploaded and no account is required."
+        },
+        {
+          "q": "Why does the first run take longer?",
+          "a": "On your first visit, your browser downloads the local AI model from this site and caches it. Later sessions reuse the cached copy."
+        },
+        {
+          "q": "Which formats and export options are supported?",
+          "a": "Batch-process JPG, PNG, WebP, and HEIC images. Export transparent PNG or WebP, add a white or custom background, and tick Also export the mask to export a separate _mask.png (white RGB with the subject silhouette in the alpha channel)."
+        },
+        {
+          "q": "Does it work on videos or GIFs, and can I brush or pick a specific object?",
+          "a": "No. It processes static JPG, PNG, WebP, and HEIC images only; videos, GIFs, and manual brush or object selection are not supported, and fine hair or transparent objects may not separate cleanly."
+        },
+        {
+          "q": "Are there limits for large images or batches?",
+          "a": "Processing depends on your device's available memory; very large images or big batches may run slower or need smaller groups."
+        }
+      ],
+      "published": "2026-12-17",
+      "updated": "2026-12-18"
+    },
+    {
+      "slug": "audio-converter",
+      "name": "Audio Converter",
+      "category": "audio",
+      "url": "https://www.filezo.org/audio-converter/",
+      "description": "Convert between MP3, WAV, OGG, FLAC, AAC, and M4A.",
+      "seoDescription": "Convert audio between MP3, WAV, OGG, FLAC and M4A with this audio converter. Adjust bitrate, OGG quality or FLAC level locally in your browser. No uploads.",
+      "primaryKeyword": "audio converter",
+      "keywords": [],
+      "formats": [
+        "MP3",
+        "WAV",
+        "OGG",
+        "FLAC",
+        "AAC",
+        "M4A"
+      ],
+      "group": "convert",
+      "accepts": [
+        "audio"
+      ],
+      "produces": [
+        "audio"
+      ],
+      "related": [
+        {
+          "slug": "video-to-mp3",
+          "name": "Video to Audio",
+          "url": "https://www.filezo.org/video-to-mp3/"
+        },
+        {
+          "slug": "audio-compressor",
+          "name": "Audio Compressor",
+          "url": "https://www.filezo.org/audio-compressor/"
+        }
+      ],
+      "next": [
+        {
+          "slug": "audio-compressor",
+          "name": "Audio Compressor",
+          "url": "https://www.filezo.org/audio-compressor/",
+          "description": "Reduce the audio file size"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Are my audio files uploaded when I convert them?",
+          "a": "No. Decoding and encoding run locally in your browser with no uploads, accounts, or fees."
+        },
+        {
+          "q": "Which audio formats can I convert between?",
+          "a": "Input browser-supported audio such as MP3, WAV, OGG, Opus, FLAC, and M4A; export MP3, WAV, OGG, FLAC, or AAC-M4A in batches."
+        },
+        {
+          "q": "Why is AAC/M4A slow or disabled in my browser?",
+          "a": "AAC/M4A export relies on browser MediaRecorder, which may encode near real time and is unavailable in some browsers. Choose MP3, WAV, OGG, or FLAC instead."
+        },
+        {
+          "q": "Can I convert video files or DRM-protected audio here?",
+          "a": "No. DRM-protected files and video files are not accepted here; for video, use the Video to Audio tool."
+        },
+        {
+          "q": "How should I choose MP3 bitrate, OGG quality, or FLAC level?",
+          "a": "Use 64–320 kbps for MP3 or AAC, tune OGG quality for smaller lossy files, and pick a FLAC compression level for lossless archiving."
+        }
+      ],
+      "published": "2026-12-02",
+      "updated": "2026-12-18"
+    },
+    {
+      "slug": "video-to-mp3",
+      "name": "Video to Audio",
+      "category": "audio",
+      "url": "https://www.filezo.org/video-to-mp3/",
+      "description": "Extract the audio track from MP4, WebM, MOV, and more.",
+      "seoDescription": "Convert video to MP3 or extract audio from video directly in your browser. Save MP3, WAV, OGG, FLAC or M4A locally, with no upload and no sign-up.",
+      "primaryKeyword": "video to mp3",
+      "keywords": [],
+      "formats": [
+        "MP4",
+        "WEBM",
+        "MOV",
+        "MP3"
+      ],
+      "group": "convert",
+      "accepts": [
+        "video"
+      ],
+      "produces": [
+        "audio"
+      ],
+      "related": [
+        {
+          "slug": "audio-converter",
+          "name": "Audio Converter",
+          "url": "https://www.filezo.org/audio-converter/"
+        },
+        {
+          "slug": "audio-compressor",
+          "name": "Audio Compressor",
+          "url": "https://www.filezo.org/audio-compressor/"
+        }
+      ],
+      "next": [
+        {
+          "slug": "audio-converter",
+          "name": "Audio Converter",
+          "url": "https://www.filezo.org/audio-converter/",
+          "description": "Convert between audio formats"
+        },
+        {
+          "slug": "audio-compressor",
+          "name": "Audio Compressor",
+          "url": "https://www.filezo.org/audio-compressor/",
+          "description": "Reduce the audio file size"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Are my videos uploaded, and can I convert MP4 to MP3 on iPhone or Android?",
+          "a": "No. Decoding and encoding run locally in your browser, so files stay on your device; MP4, WebM, MOV, and M4V are supported in desktop and mobile browsers, including on iPhone and Android. The tool is free and requires no sign-up."
+        },
+        {
+          "q": "Can I paste a YouTube, TikTok, or protected video link?",
+          "a": "No. It only accepts local MP4, WebM, MOV, and M4V files; URL downloads and DRM-protected videos are not supported."
+        },
+        {
+          "q": "Why is the AAC-M4A output option grayed out?",
+          "a": "AAC-M4A depends on your browser's MediaRecorder support. If it is unavailable, choose MP3, WAV, OGG, or FLAC instead."
+        },
+        {
+          "q": "Why did my video fail or take a long time?",
+          "a": "Videos with unsupported codecs, such as some HEVC streams, cannot be decoded in the browser. Long or large files are slower and limited by memory."
+        },
+        {
+          "q": "Can I convert several videos and adjust quality?",
+          "a": "Yes. Batch conversion works, and you can set MP3 bitrate, OGG quality, or FLAC compression before saving."
+        }
+      ],
+      "published": "2026-12-02",
+      "updated": "2026-12-19"
+    },
+    {
+      "slug": "audio-compressor",
+      "name": "Audio Compressor",
+      "category": "audio",
+      "url": "https://www.filezo.org/audio-compressor/",
+      "description": "Lower bitrate or sample rate to reduce audio file size.",
+      "seoDescription": "Use this free audio compressor to compress audio files locally in your browser. Adjust bitrate, sample rate, and channels with no upload to shrink files.",
+      "primaryKeyword": "audio compressor",
+      "keywords": [],
+      "formats": [
+        "MP3",
+        "WAV",
+        "OGG",
+        "M4A"
+      ],
+      "group": "optimize",
+      "accepts": [
+        "audio"
+      ],
+      "produces": [
+        "audio"
+      ],
+      "related": [
+        {
+          "slug": "audio-converter",
+          "name": "Audio Converter",
+          "url": "https://www.filezo.org/audio-converter/"
+        },
+        {
+          "slug": "video-to-mp3",
+          "name": "Video to Audio",
+          "url": "https://www.filezo.org/video-to-mp3/"
+        }
+      ],
+      "next": [
+        {
+          "slug": "audio-converter",
+          "name": "Audio Converter",
+          "url": "https://www.filezo.org/audio-converter/",
+          "description": "Convert between audio formats"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How do I compress an MP3 or WAV without losing quality?",
+          "a": "For MP3, keep MP3 output, choose 128–192 kbps, and keep the original sample rate. For WAV or FLAC, converting to MP3 or OGG shrinks the file most; for speech or podcasts, mixing to mono reduces size further."
+        },
+        {
+          "q": "Can I compress audio to an exact size like 14 MB or 20 MB?",
+          "a": "No. Size is controlled indirectly with bitrate (64–256 kbps), sample rate (down to 16000 Hz), mono channels, or converting WAV/FLAC to MP3/OGG."
+        },
+        {
+          "q": "Are my audio files uploaded to a server?",
+          "a": "No. All decoding and encoding happen locally in your browser with no registration. Very large tracks are limited by available memory."
+        },
+        {
+          "q": "Which formats are supported, and can it compress video or lossless audio?",
+          "a": "Input browser-decodable audio such as MP3, WAV, OGG, FLAC, and M4A; export MP3, AAC-M4A, or OGG. Video, DRM-protected tracks, and lossless output are not supported."
+        },
+        {
+          "q": "Why is AAC-M4A unavailable or slow?",
+          "a": "AAC-M4A uses your browser's MediaRecorder API, which varies by browser and device. Choose MP3 or OGG for more consistent local batch processing."
+        }
+      ],
+      "published": "2026-12-17",
+      "updated": "2026-12-19"
+    }
+  ]
+}
