@@ -1,6 +1,8 @@
-# Publishing checklist (not submitted yet)
+# Publishing checklist (on hold — do not submit yet)
 
-The server is built, deployed, and tested at `https://mcp.filezo.org/mcp`. **Nothing has been submitted to any MCP registry or directory yet.** Free listings only unless the owner explicitly approves a paid option.
+The server is built, deployed, and tested at `https://mcp.filezo.org/mcp`. **Nothing has been submitted to any MCP registry or directory yet.**
+
+> **Owner decision (2026-12-20): HOLD.** The current MCP is a thin guide/recommendation server that mostly returns links. Keep it frozen for now and enrich it later (preferred future direction: a real local stdio MCP that converts local PDF/image files on the user's machine, or MCP Apps; not server-side file upload). **Do not publish or submit to any directory until all of Filezo's SOON/parked tools (27 at the time of this note) are live and the owner explicitly says to start.** When that time comes, use free listings first to seek backlinks/links unless the owner approves a paid option. See `https://github.com/paneme/filezo-site/blob/main/docs/research/2026-12-20-mcp-service.md` for the full record.
 
 ## Ready now
 
@@ -12,7 +14,7 @@ The server is built, deployed, and tested at `https://mcp.filezo.org/mcp`. **Not
 - [x] `server.json` for a remote-only official MCP Registry entry (`org.filezo/filezo-mcp`, version `1.0.0`)
 - [x] No-auth, no-secret, no-storage deployment
 
-## Not done yet (owner asked to wait)
+## Not done yet (paused by owner until all SOON tools are live and MCP is enriched)
 
 - [ ] Publish to the official MCP Registry (preview): requires proving control of `filezo.org` via DNS TXT or HTTP well-known namespace verification, then `mcp-publisher publish`. Remote-only entries need no npm package.
 - [ ] Glama listing/claim (free; often syncs from the official Registry hourly; remote connector/Add Server).

@@ -9,7 +9,7 @@ This server is a **guide and recommendation service**, not a file converter. It 
 - **Health:** `https://mcp.filezo.org/health`
 - **Website:** `https://www.filezo.org/`
 - **License:** [MIT](./LICENSE)
-- **MCP Registry status:** `server.json` is prepared but **not yet published**. No directories have been submitted yet.
+- **MCP Registry status:** `server.json` is prepared but **not yet published**. No directories have been submitted yet. **On hold (2026-12-20):** the current version only recommends tools and returns links; it will be enriched later (preferred: a real local stdio converter for PDF/images, or MCP Apps). Directory submissions / backlink promotion are deferred until all of Filezo's SOON/parked tools are live and the owner explicitly starts it — see [PUBLISHING.md](./PUBLISHING.md).
 
 ## Privacy and scope
 
